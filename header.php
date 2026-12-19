@@ -6,7 +6,7 @@
     <link rel="icon" href="img\favicon.png" type="image/gif" sizes="16x16">
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Frizcool India (I) PVT LTD" name="description">
+    <meta content="<?php echo isset($pageMetaDescription) ? htmlspecialchars($pageMetaDescription, ENT_QUOTES, 'UTF-8') : 'Frizcool India (I) PVT LTD'; ?>" name="description">
     <meta content="" name="keywords">
     <meta content="" name="author">
     <!-- CSS Files
